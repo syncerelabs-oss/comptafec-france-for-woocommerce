@@ -1,0 +1,19 @@
+/* ComptaFEC France checkout SIRET helper */
+.comptafec-checkout-helper {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 6px 0 12px;
+}
+.comptafec-lookup-btn {
+	font-size: 0.9em;
+	cursor: pointer;
+}
+.comptafec-status-msg {
+	font-size: 0.875em;
+	line-height: 1.4;
+}
+.comptafec-status-ok { color: #116329; }
+.comptafec-status-error { color: #b42318; }
+.comptafec-status-loading { color: #475467; }
